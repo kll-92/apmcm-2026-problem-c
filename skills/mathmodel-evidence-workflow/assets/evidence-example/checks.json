@@ -1,0 +1,24 @@
+[
+  {
+    "id": "treatment-probability-at-50m",
+    "table": "results.csv",
+    "where": {"group": "treatment", "distance_m": "50"},
+    "column": "response_probability",
+    "expected": 0.64,
+    "abs_tol": 0.005
+  },
+  {
+    "id": "control-latency-at-50m",
+    "table": "results.csv",
+    "where": {"group": "control", "distance_m": "50"},
+    "column": "latency_seconds",
+    "expected": ""
+  },
+  {
+    "id": "control-support-at-50m",
+    "table": "results.csv",
+    "where": {"group": "control", "distance_m": "50"},
+    "column": "support_status",
+    "expected": "no_observed_response"
+  }
+]
