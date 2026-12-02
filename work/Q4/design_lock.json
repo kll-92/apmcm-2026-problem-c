@@ -1,0 +1,26 @@
+{
+  "locked_utc": "2026-11-29T11:27:51.502770+00:00",
+  "config_sha256": "501d74fb070799b3fd3cc5e86950bb40361e0627416fd0c3f31fe47c9f464524",
+  "frozen_inputs": {
+    "date/Data01_AfricanPenguins_seasurface_calls_acoustics.csv": "1328f92601a84d81dbf8e1404fa0eeabc36cdf17a7626d9746aa62794827d02e",
+    "date/Data02_AfricanPenguins_playbacks_data.csv": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+    "date/Data03_correlation1m_flat_call_spectrogram.csv": "a75ab6b2828ed7f7529151c9fb9ba253cf7ab37c7e59f232395adb4d8c43f045",
+    "date/Data04_correlation1m_modulated_call_spectrogram.csv": "2934077adf9fc73a292c1598bc8960ed8aac0964f59dc5cf8aa644db504ac0c8",
+    "date/Data05_correlation1m_twovoice_call_spectrogram.csv": "7b2caf853e081badf344336204ff1a348a9251185a8fc863597ccf56eeadbd86",
+    "date/Data06_correlation1m_flat_call_amplitude_spectrum.csv": "3ad36a05550833806aa8eb9907ad17ef5c2ac2a49ee9360f14c60f4f6013bb64",
+    "date/Data07_correlation1m_modulated_call_amplitude_spectrum.csv": "242c542f98a9220e37d4dbbc9919a623adc5313ad5d090d391cdc0822033cc14",
+    "date/Data08_correlation1m_twovoice_call_amplitude_spectrum.csv": "0e30187ab35b9951c631b42d783b316e1c2bab8df5880f2a7245cc0b1625fdd5",
+    "date/Data09_correlation1m_flat_call_envelope.csv": "99fcc427448d7abac15dcf097b73095a25942ab2094fbe2a8274b51da1293ed4",
+    "date/Data10_correlation1m_modulated_call_envelope.csv": "100aac915d008ccc6775cd7b4b5ccbb3e65769c760b0dbacb42f617b6e09e771",
+    "date/Data11_correlation1m_twovoice_call_envelope.csv": "7644f11053056cfc3e86db0ebce98001ee9e7d7ee428602101cf18acd083157c",
+    "work/Q2/tables/fidelity_curves.csv": "74e3c5ceef8be6acefff629d49469cb8a4f8f00a94ac318b2de5ab116926f2f9",
+    "work/Q2/tables/model_family_radius_sensitivity.csv": "93cf278be3124a46e399a53181565e4f57823ad45855e1457696355dc3d51f71",
+    "work/Q3/saved_models.json": "9500fea1fdb5323bd431902e500cce4c15c75db5db842357ee078624d172a5cc",
+    "work/Q3/tables/bootstrap_predictions.npz": "de0cbaf1b1008fcd8de18f5150cc49d7fc9dd0b5df5233029c15adb0ce67af5e",
+    "work/Q3/tables/combination_probabilities.csv": "9aff1ec6a0d855313e9f5956f835e30d47653dadda00c35c9c46562fae14862c",
+    "work/Q3/tables/fold_assignment.csv": "60c11d994f9090cb269c06894acfdd5d14c224aad001065e5106d57de8939a05",
+    "work/Q3/tables/oof_probabilities.csv": "b5aec39111e4841f1310a869d1b33cd0769971ef87e4f8742a8f9f0a36188953",
+    "work/Q3/tables/q4_behavior_interface.csv": "5b7317f1156ff65fb86b5748509e2962dc4fcbafe88be807213b81bd08100ec9"
+  },
+  "reference_directory_opened": false
+}

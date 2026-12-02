@@ -1,0 +1,4 @@
+model,score,increasing,outside
+exponential,0.0749649661579,0,0
+gam,0.0655531376445,0,0
+isotonic,0.0621522588146,0,0

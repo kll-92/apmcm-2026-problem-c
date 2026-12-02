@@ -1,0 +1,18 @@
+{
+  "seed": 20261129,
+  "bootstrap": 1000,
+  "thinning_repeats": 200,
+  "ci": [
+    0.025,
+    0.975
+  ],
+  "gam_df": 4,
+  "gam_degree": 3,
+  "gam_alpha": 0.01,
+  "isotonic_preference_rmse_tolerance": 0.01,
+  "selection": "Global equal-curve mean interior leave-distance-out RMSE; candidates must be bounded and nonincreasing on full-fit grid; prefer isotonic if within 0.01 of best eligible.",
+  "fidelity": "clip(mean correlation,0,1); all observed correlations nonnegative; not a probability",
+  "radii": "prefix from 4 m continuously >= tau; equality at 256 counts within observed boundary; >256 only if strictly above",
+  "interval_scope": "pointwise/conditional, fixed selected family; unknown recording dependencies not estimated",
+  "missing_bounds": "unobserved correlations allowed [-1,1], moment bounds only, no filled records"
+}

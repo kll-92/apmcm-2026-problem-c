@@ -1,0 +1,10 @@
+call,context,N,weighting,scenario,tau,eta,relative_loss,support_min_m,support_max_m,group_size_supported,R_F_native_m,R_F_native_status,R_F_native_display,R_F_common_m,R_F_common_status,R_F_common_display,R_U_m,R_U_status,R_U_display,R_effective_m,R_effective_status,R_effective_display
+flat,after,8,any,baseline,0.5,0.5,0,5,200,True,89.897956665,crossing,89.90,89.897956665,crossing,89.90,200,upper_unresolved,≥200 (outside domain unverified),89.897956665,crossing,89.90
+flat,commuting,8,any,baseline,0.5,0.5,0,5,150,True,89.897956665,crossing,89.90,89.897956665,crossing,89.90,150,upper_unresolved,≥150 (outside domain unverified),89.897956665,crossing,89.90
+flat,searching,8,any,baseline,0.5,0.5,0,50,150,True,89.897956665,crossing,89.90,89.897956665,crossing,89.90,150,upper_unresolved,≥150 (outside domain unverified),89.897956665,crossing,89.90
+mod,after,8,any,baseline,0.5,0.5,0,30,120,True,150.47105267,crossing,150.47,120,upper_unresolved,≥120 (outside domain unverified),120,upper_unresolved,≥120 (outside domain unverified),120,upper_unresolved,≥120 (outside domain unverified)
+mod,commuting,8,any,baseline,0.5,0.5,0,20,150,True,150.47105267,crossing,150.47,150,upper_unresolved,≥150 (outside domain unverified),122.596534072,crossing,122.60,122.596534072,crossing,122.60
+mod,searching,8,any,baseline,0.5,0.5,0,10,150,False,150.47105267,crossing,150.47,,no_support,no_support,,no_support,no_support,,no_support,no_support
+tv,after,8,any,baseline,0.5,0.5,0,20,200,True,180.103462109,crossing,180.10,180.103462109,crossing,180.10,200,upper_unresolved,≥200 (outside domain unverified),180.103462109,crossing,180.10
+tv,commuting,8,any,baseline,0.5,0.5,0,20,150,True,180.103462109,crossing,180.10,150,upper_unresolved,≥150 (outside domain unverified),150,upper_unresolved,≥150 (outside domain unverified),150,upper_unresolved,≥150 (outside domain unverified)
+tv,searching,8,any,baseline,0.5,0.5,0,40,200,True,180.103462109,crossing,180.10,180.103462109,crossing,180.10,200,upper_unresolved,≥200 (outside domain unverified),180.103462109,crossing,180.10

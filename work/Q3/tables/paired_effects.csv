@@ -1,0 +1,5 @@
+outcome,n_pairs,call_yes,control_yes,call_only,control_only,rate_difference,group_low,group_high,exact_p,p_holm,p_adjustment_family
+ResponseYesNo,139,90,18,74,2,0.517985611511,0.424460431655,0.604316546763,7.74770448942e-20,,primary_unadjusted
+HeadsUpYesNo,139,55,13,45,3,0.302158273381,0.219244604317,0.388489208633,1.31258559577e-10,2.62517119154e-10,three_secondary_behaviors
+VocalYesNo,139,76,5,73,2,0.510791366906,0.41726618705,0.589928057554,1.50930683289e-19,4.52792049867e-19,three_secondary_behaviors
+ApproachYesNo,139,23,0,23,0,0.165467625899,0.115107913669,0.230215827338,2.38418579102e-07,2.38418579102e-07,three_secondary_behaviors

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+/date/Data*.csv -text whitespace=cr-at-eol
+*.npz binary
+/work/Q3/reporting/*.csv -text whitespace=cr-at-eol

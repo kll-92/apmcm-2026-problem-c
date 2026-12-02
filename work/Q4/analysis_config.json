@@ -1,0 +1,18 @@
+{
+  "index": "min(F_scenario/tau, U/eta); effective when >= 1",
+  "primary_utility": "U = 1 - P000, equal unit utility for all nonempty group behaviors",
+  "approach_sensitivity": "U = 0.75*(1-P000) + 0.25*P(Approach); same weight for each combination with approach, no count interpretation",
+  "primary_size": 8,
+  "sizes": [8, 4, 2],
+  "tau_base": 0.5,
+  "eta_base": 0.5,
+  "eta_grid": [0.3, 0.5, 0.7],
+  "tau_grid": [0.3, 0.5, 0.6, 0.7],
+  "relative_loss_grid": [0.05, 0.10, 0.15, 0.20],
+  "group_validation": "At each requested N, score frozen original expID held-out probabilities on exact-N records, with natural call subset and training-cell Distance/N range checks. For N=2,4 admission to sensitivity main table needs at least one range-supported natural call record in at least two test folds. No refit or test-dependent threshold adjustments. Report per-cell exact-N validation support separately.",
+  "support": "Cellwise training/observed marginal Distance and group-size ranges, not a claim of joint density. Evaluate joint radius on common domain with acoustic prefix anchored at native 4m, behavior prefix anchored at its own support lower bound.",
+  "noise": "Relative F change F_noise=(1-loss)*F; threshold shifts and relative losses evaluated separately. Raw group response P is fixed; report acoustically qualified group response P_any*1(F_scenario>=tau) as a conditional scenario only.",
+  "uncertainty": "Q2 conditional curve band and model family ranges; Q3 N8 frozen bootstrap pointwise bounds for U and all-N frozen candidate range; only use range-eligible models; radius endpoint mapping is diagnostic, not joint 95% interval. No Q3 bootstrap reuse at N=2 or 4.",
+  "critical_eta": "Minimum U on behavioral-support prefix through an identified native RF. Label equal-radius solution only where endpoint is supported and is a strict right-going crossing. Otherwise report a binding transition or reason for unavailable.",
+  "interpolation": "Piecewise linear F from frozen Q2 curves; evaluate saved Q3 parameters on 0.25m mesh including exact support endpoints, interpolate first downcrossing. When domain endpoint passes report >=upper, outside domain unverified."
+}

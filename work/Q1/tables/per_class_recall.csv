@@ -1,0 +1,16 @@
+model,CallType,n,recall,ci_low,ci_high,interval_type
+dummy,flat,44,1,1,1,95% date-cluster percentile; conditional on fixed OOF predictions
+dummy,mod,40,0,0,0,95% date-cluster percentile; conditional on fixed OOF predictions
+dummy,tv,24,0,0,0,95% date-cluster percentile; conditional on fixed OOF predictions
+forest,flat,44,0.409090909091,0.239952380952,0.567582923833,95% date-cluster percentile; conditional on fixed OOF predictions
+forest,mod,40,0.375,0.238095238095,0.52,95% date-cluster percentile; conditional on fixed OOF predictions
+forest,tv,24,0.333333333333,0,0.564102564103,95% date-cluster percentile; conditional on fixed OOF predictions
+lda,flat,44,0.363636363636,0.224090038314,0.564102564103,95% date-cluster percentile; conditional on fixed OOF predictions
+lda,mod,40,0.3,0.178518907563,0.37840167754,95% date-cluster percentile; conditional on fixed OOF predictions
+lda,tv,24,0.208333333333,0.0665625,0.333333333333,95% date-cluster percentile; conditional on fixed OOF predictions
+logistic,flat,44,0.454545454545,0.295454545455,0.666666666667,95% date-cluster percentile; conditional on fixed OOF predictions
+logistic,mod,40,0.175,0.0302807486631,0.300047169811,95% date-cluster percentile; conditional on fixed OOF predictions
+logistic,tv,24,0.25,0.0769230769231,0.4,95% date-cluster percentile; conditional on fixed OOF predictions
+nested_selected,flat,44,0.340909090909,0.205863499246,0.5,95% date-cluster percentile; conditional on fixed OOF predictions
+nested_selected,mod,40,0.325,0.214285714286,0.459511434511,95% date-cluster percentile; conditional on fixed OOF predictions
+nested_selected,tv,24,0.375,0.105263157895,0.6,95% date-cluster percentile; conditional on fixed OOF predictions

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Math Modeling Evidence Workflow"
+  short_description: "Plan, verify, and document modeling work"
+  default_prompt: "Use $mathmodel-evidence-workflow to design and verify a modeling problem from its source materials."
